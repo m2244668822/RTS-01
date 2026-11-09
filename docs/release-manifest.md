@@ -56,6 +56,12 @@ The reviewed public material is presented through `docs/public-showcase-map.md`.
 
 The Traditional Chinese public case study is a de-identified rewrite at `docs/case-study-zh-hant.md`. It is a learning document, not a private transcript or a claim that every historical agentic run passed.
 
+## Documentation expansion note (2026-11-09)
+
+The public repository now includes `docs/ai-collaboration-case-zh-hant.md` and its de-identified evidence card at `docs/assets/ai-collaboration-verification.svg`. The addition keeps the case structure (ambiguous request, task decomposition, first-version failure, correction, bounded tests, human–AI boundary and readback) while excluding raw Actions logs, private paths, runner identities, service identities, commit identifiers and authentication material.
+
+The added files were checked for private identifiers and common credential-shaped patterns before publication. This is a bounded textual preflight, not a comprehensive secret scan, privacy certification or production-readiness claim.
+
 ## Synthetic contract verification
 
 The public reference runner was verified locally and by GitHub Actions Run `42053189781` at commit `e108488abb2e1e34202be83f48515c080b01d4e5`.

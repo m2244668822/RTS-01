@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">RTS-01 去識別化 AI 協作測試結果</title>
+  <desc id="desc">公開版驗收摘要，不含私有 Runner、路徑、原始 logs 或 commit 識別碼。</desc>
+  <rect width="1200" height="760" fill="#10151c"/>
+  <rect x="48" y="42" width="1104" height="676" rx="18" fill="#18212b" stroke="#3b4b5d"/>
+  <text x="90" y="105" fill="#74d3ff" font-family="Segoe UI, Microsoft JhengHei, sans-serif" font-size="34" font-weight="700">RTS-01｜AI 協作驗收結果</text>
+  <text x="90" y="143" fill="#b9c8d8" font-family="Segoe UI, Microsoft JhengHei, sans-serif" font-size="18">去識別化公開證據卡｜單一受限 agentic contract</text>
+  <g font-family="Consolas, Microsoft JhengHei, monospace" font-size="21">
+    <rect x="90" y="190" width="490" height="112" rx="12" fill="#202d3a" stroke="#45d483" stroke-width="4"/>
+    <text x="116" y="230" fill="#9fc1d9" font-family="Segoe UI, Microsoft JhengHei, sans-serif" font-size="17" font-weight="700">CHECKOUT / RUNTIME</text>
+    <text x="116" y="269" fill="#68e39d">PASS</text>
+    <rect x="620" y="190" width="490" height="112" rx="12" fill="#202d3a" stroke="#45d483" stroke-width="4"/>
+    <text x="646" y="230" fill="#9fc1d9" font-family="Segoe UI, Microsoft JhengHei, sans-serif" font-size="17" font-weight="700">HEADLESS READINESS</text>
+    <text x="646" y="269" fill="#68e39d">PASS</text>
+    <rect x="90" y="334" width="490" height="112" rx="12" fill="#202d3a" stroke="#45d483" stroke-width="4"/>
+    <text x="116" y="374" fill="#9fc1d9" font-family="Segoe UI, Microsoft JhengHei, sans-serif" font-size="17" font-weight="700">BOUNDED TESTS</text>
+    <text x="116" y="413" fill="#68e39d">7 + 15 passed</text>
+    <rect x="620" y="334" width="490" height="112" rx="12" fill="#202d3a" stroke="#45d483" stroke-width="4"/>
+    <text x="646" y="374" fill="#9fc1d9" font-family="Segoe UI, Microsoft JhengHei, sans-serif" font-size="17" font-weight="700">AGENTIC EXECUTOR</text>
+    <text x="646" y="413" fill="#68e39d">PASS</text>
+    <rect x="90" y="478" width="490" height="112" rx="12" fill="#202d3a" stroke="#45d483" stroke-width="4"/>
+    <text x="116" y="518" fill="#9fc1d9" font-family="Segoe UI, Microsoft JhengHei, sans-serif" font-size="17" font-weight="700">CAS RESULT WRITEBACK</text>
+    <text x="116" y="557" fill="#68e39d">PASS</text>
+    <rect x="620" y="478" width="490" height="112" rx="12" fill="#202d3a" stroke="#45d483" stroke-width="4"/>
+    <text x="646" y="518" fill="#9fc1d9" font-family="Segoe UI, Microsoft JhengHei, sans-serif" font-size="17" font-weight="700">REMOTE READBACK</text>
+    <text x="646" y="557" fill="#68e39d">INBOX_RESULT_PUSHED</text>
+  </g>
+  <text x="90" y="652" fill="#9fb0bf" font-family="Segoe UI, Microsoft JhengHei, sans-serif" font-size="16">公開版保留 aggregate outcome；原始 Actions logs、私有路徑、服務身份與 commit 識別碼已排除。</text>
+</svg>

@@ -33,6 +33,7 @@ visible ≠ runnable ≠ claimed ≠ executed ≠ verified
 | 入口 | 內容 |
 | --- | --- |
 | [工程案例研究](docs/case-study-zh-hant.md) | 問題、診斷、失敗校準與人機分工 |
+| [AI 協作作品集摘要](docs/ai-collaboration-case-zh-hant.md) | 一個去識別化完整案例：需求拆解、錯誤修正、測試與 Result readback |
 | [探索歷程與工程學習](docs/project-history-zh-hant.md) | 觀察、推論、驗證結果與可重用規則 |
 | [公開展示索引](docs/public-showcase-map.md) | 所有公開內容的閱讀地圖 |
 | [安全公開邊界](docs/publication-boundary.md) | 哪些內容可以公開、哪些必須排除 |
@@ -118,3 +119,7 @@ queue
 `PUBLIC_CANDIDATE`
 
 此 repository 是經過整理的公開技術文件與合成測試展示。它不是 general-purpose unattended agent runtime，也不是 production certification。
+
+## AI 協作案例入口
+
+[AI 協作作品集摘要](docs/ai-collaboration-case-zh-hant.md) 展示一個完整但受限的案例：模糊需求 → Agent 任務拆解 → 第一版錯誤 → 最小修正 → bounded tests → CAS Result writeback → remote readback。頁面只保留去識別化的 aggregate evidence，不公開私有 Runner、原始 Actions logs、服務身份、本機路徑或認證資料。
