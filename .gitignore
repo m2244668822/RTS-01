@@ -11,4 +11,5 @@ logs/
 .rts01-synthetic-run/
 .rts01-check/
 __pycache__/
-
+.venv/
+*.pyc

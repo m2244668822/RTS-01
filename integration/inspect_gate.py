@@ -1,28 +1,32 @@
-"""Inspect AI scores the observation, never the assistant's completion claim."""
-from inspect_ai import Task, eval
-from inspect_ai.dataset import Sample
-from inspect_ai.scorer import CORRECT, INCORRECT, Score, accuracy, scorer
-from inspect_ai.solver import solver
-from .evidence import accepted
+"""Deterministic Inspect AI scoring against independently read fixture evidence."""
+from .store import Store, owner_for
 
-@solver
-def no_model_call():
-    async def solve(state, generate):
-        return state
-    return solve
+def evaluate(receipt, log_dir):
+    from inspect_ai import Task, eval
+    from inspect_ai.dataset import Sample
+    from inspect_ai.scorer import CORRECT, INCORRECT, Score, accuracy, scorer
+    from inspect_ai.solver import solver
 
-@scorer(metrics=[accuracy()])
-def evidence_score():
-    async def score(state, target):
-        ok = accepted(state.metadata["observation"])
-        return Score(value=CORRECT if ok else INCORRECT)
-    return score
+    @solver
+    def no_model():
+        async def solve(state, generate):
+            return state
+        return solve
 
-def evaluate(observation: dict, log_dir: str) -> bool:
-    task = Task(dataset=[Sample(input="Validate fixed RTS-01 fixture evidence", target="C",
-        metadata={"observation": observation})], solver=no_model_call(), scorer=evidence_score())
-    logs = eval(task, model="mockllm/model", log_dir=log_dir)
-    if len(logs) != 1 or logs[0].status != "success" or not logs[0].samples or len(logs[0].samples) != 1:
-        return False
-    scores = logs[0].samples[0].scores or {}
-    return len(scores) == 1 and next(iter(scores.values())).value == CORRECT
+    @scorer(metrics=[accuracy()])
+    def check():
+        async def score(state, target):
+            data = state.metadata["receipt"]
+            try:
+                observed = Store(log_dir.parent).verify(data["run_id"], owner_for(data["run_id"]))
+                ok = observed == data
+            except (ValueError, KeyError, OSError):
+                ok = False
+            return Score(value=CORRECT if ok else INCORRECT)
+        return score
+    task = Task(dataset=[Sample(input="Verify local synthetic receipt", target="C",
+                    metadata={"receipt": receipt})], solver=no_model(), scorer=check())
+    logs = eval(task, model="mockllm/model", log_dir=str(log_dir))
+    return (len(logs) == 1 and logs[0].status == "success" and bool(logs[0].samples)
+            and len(logs[0].samples) == 1 and bool(logs[0].samples[0].scores)
+            and next(iter(logs[0].samples[0].scores.values())).value == CORRECT)

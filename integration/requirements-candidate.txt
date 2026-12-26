@@ -1,7 +1,2 @@
-# Review and resolve exact versions in an isolated environment before install.
-dbos
-temporalio
-langgraph
-opentelemetry-api
-opentelemetry-sdk
-inspect-ai
+# Compatibility entry point. Install the hashed requirements.lock for reproducible runs.
+-r requirements.in
