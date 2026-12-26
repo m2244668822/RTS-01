@@ -23,6 +23,8 @@ jobs:
           python -VV
           python -m pip --version
           python -m pip check
+      - name: Verify locked third-party notice inventory
+        run: python -m integration.notice_inventory --platform linux-x86_64 --check integration/third-party-notices-linux-py313.json
       - name: Reference and ledger tests
         run: python -m unittest discover -s tests -v
       - name: Real backend recovery and concurrency

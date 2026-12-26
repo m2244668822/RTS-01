@@ -62,7 +62,50 @@ def crash_and_resume(backend, root, address=None):
         raise AssertionError(f"checkpoint was not reused: {counts}")
     return receipt
 
+
+def corrupt_cached_receipt_is_blocked(test, backend, root, address=None):
+    from .store import connect
+    run_id = uuid.uuid4().hex
+    run_one(backend, root, run_id, address)
+    with connect(root / "mirror.sqlite") as db:
+        changed = db.execute("UPDATE publications SET payload=? WHERE run_id=?",
+                             (b"corrupted", run_id)).rowcount
+    test.assertEqual(changed, 1)
+    retry = subprocess.run(command(backend, root, run_id, address), capture_output=True,
+                           text=True, timeout=130)
+    test.assertNotEqual(retry.returncode, 0, "corrupted cached receipt was accepted")
+    test.assertIn("readback mismatch", retry.stdout + retry.stderr)
+
 class Acceptance(unittest.TestCase):
+    def test_inspect_rejects_forged_and_corrupt_evidence(self):
+        import contextlib
+        import io
+        from .inspect_gate import evaluate
+        from .store import connect
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            store = Store(root)
+            run_id = uuid.uuid4().hex
+            owner = owner_for(run_id)
+            store.enqueue(run_id)
+            store.claim(run_id, owner)
+            store.publish(run_id, owner, expected(run_id, owner))
+            receipt = store.verify(run_id, owner)
+            with contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()):
+                self.assertTrue(evaluate(receipt, root / "inspect-logs"))
+                for field in ("sha256", "correlation_id", "owner"):
+                    with self.subTest(field=field):
+                        self.assertFalse(evaluate({**receipt, field: "forged"}, root / "inspect-logs"))
+                with connect(store.mirror) as db:
+                    db.execute("UPDATE publications SET payload=? WHERE run_id=?", (b"corrupt", run_id))
+                self.assertFalse(evaluate(receipt, root / "inspect-logs"))
+                with connect(store.mirror) as db:
+                    db.execute("DELETE FROM publications WHERE run_id=?", (run_id,))
+                self.assertFalse(evaluate(receipt, root / "inspect-logs"))
+            with connect(store.local) as db:
+                self.assertEqual(db.execute("SELECT status FROM runs WHERE id=?", (run_id,)).fetchone()[0], "running")
+                self.assertEqual(db.execute("SELECT COUNT(*) FROM evaluations WHERE run_id=?", (run_id,)).fetchone()[0], 0)
+
     def test_dbos(self):
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)
@@ -74,6 +117,7 @@ class Acceptance(unittest.TestCase):
             receipts = run_concurrent(root, run_id)
             self.assertEqual(len({r["sha256"] for r in receipts}), 1)
             self.assertEqual(run_one("dbos", root, run_id)["sha256"], receipts[0]["sha256"])
+            corrupt_cached_receipt_is_blocked(self, "dbos", root)
 
     def test_temporal(self):
         from temporalio.testing import WorkflowEnvironment
@@ -94,6 +138,7 @@ class Acceptance(unittest.TestCase):
                         receipts = list(pool.map(lambda _: run_one("temporal", root, run_id, address), range(3)))
                     if len({r["sha256"] for r in receipts}) != 1:
                         raise AssertionError("concurrent submissions diverged")
+                    corrupt_cached_receipt_is_blocked(self, "temporal", root, address)
         asyncio.run(exercise())
 
 if __name__ == "__main__":

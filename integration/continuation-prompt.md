@@ -11,7 +11,7 @@
 1. 核對實際分支與 CI，確認 Python 3.13 的雜湊鎖定檔可以乾淨安裝，並執行 pip check。
 2. 執行 python -m unittest discover -s tests -v 與 python -m unittest integration.acceptance -v。Temporal 測試需可取得指定版本的本機開發 CLI。
 3. 驗證兩個後端的正常流程、受控中斷後恢復、重複提交、併發衝突、錯誤讀回與完成前的獨立評估。保存可重現的測試結果、版本與範圍。
-4. 檢查根授權、相依套件的授權資訊與尚未審查的第三方通知。來源 commit 與實際安裝的 wheel 分開記錄。
+4. 檢查根授權、相依套件的授權資訊與尚未審查的第三方通知。讀取 integration/third-party-notice-review.md，核對兩個平台的通知清單與 Linux CI 比對結果。來源 commit 與實際安裝的 wheel 分開記錄。
 5. 若上述測試失敗，先在隔離工作區重現並修正，再更新 Draft PR 的獨立分支。重新讀取遠端 HEAD 與 CI 結果。
 
 ## 邊界

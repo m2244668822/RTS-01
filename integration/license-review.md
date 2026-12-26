@@ -12,9 +12,10 @@ commits in upstream-lock.json. Git blob IDs identify the reviewed files.
 | Inspect AI | MIT | 72fc87742ef8a944fab4f28fe6231696c62f2fa4 |
 | Temporal Python SDK | MIT | c7f1b9e7e809f4134614fdd5bd1b00c5e3a8df87 |
 
-The accompanying dependency inventory records installed wheel metadata for
-Windows and Python 3.13. It does not replace inspection of each distribution's
-license texts, notices, bundled components, or platform-specific dependencies.
+The original dependency inventory records Windows Python 3.13 wheel metadata.
+The [third-party notice review](third-party-notice-review.md) adds Windows and
+Linux legal-file and shared-library fingerprints, review findings and unresolved
+items. These records do not replace review of the exact artifacts to be shipped.
 The hashed lock includes other platform variants. Review those artifacts and
 their notices before redistribution. The source commits and runtime wheels have
 separate provenance. No legal clearance or production certification is claimed.

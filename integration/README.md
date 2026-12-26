@@ -26,7 +26,9 @@ starts a loopback server with a temporary persistent database. It kills only
 its own fixture subprocess at a test barrier, restarts it, and checks that
 completed graph nodes were not repeated. It also submits duplicate runs concurrently, using one DBOS executor and
 multiple Temporal workers. The dependency-free ledger tests cover competing claims,
-repeated publication, and missing or corrupted mirror data.
+repeated publication, and missing or corrupted mirror data. The runtime
+acceptance suite also checks that both backends reject a corrupted cached receipt
+and that Inspect AI rejects forged fields and missing or corrupted evidence.
 
 ## Boundaries
 
@@ -38,7 +40,10 @@ an activity, so the ledger remains idempotent. Checkpoint databases and
 workflow history must be retained together for recovery. Local traces can
 cover only nodes executed in the current attempt.
 
-See license-review.md for the scope of the license inventory and
+See [third-party-notice-review.md](third-party-notice-review.md) for notice
+findings, unresolved redistribution issues and inventory reproduction commands.
+Linux CI checks the installed wheels against the committed notice inventory.
+See license-review.md for the scope of the upstream license inventory and
 continuation-prompt.md for a reusable handoff prompt.
 
 The pinned upstream Git submodules provide source provenance. Runtime wheels
