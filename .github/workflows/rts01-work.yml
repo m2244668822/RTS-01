@@ -1,0 +1,51 @@
+name: RTS-01 bounded work
+run-name: rts01-${{ inputs.request_id }}-${{ inputs.revision }}
+
+on:
+  workflow_dispatch:
+    inputs:
+      request_id:
+        description: Unique RTS-01 dispatch identifier
+        required: true
+        type: string
+      revision:
+        description: Full commit SHA to test
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  rts01-tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Validate request
+        env:
+          REQUEST_ID: ${{ inputs.request_id }}
+          REVISION: ${{ inputs.revision }}
+        run: |
+          [[ "$REQUEST_ID" =~ ^[0-9a-f]{32}$ ]]
+          [[ "$REVISION" =~ ^[0-9a-f]{40}$ ]]
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.revision }}
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify tested revision
+        env:
+          EXPECTED_REVISION: ${{ inputs.revision }}
+        run: test "$(git rev-parse HEAD)" = "$EXPECTED_REVISION"
+      - name: Run bounded Python tests
+        run: |
+          python - <<'PY'
+          import unittest
+          suite = unittest.defaultTestLoader.discover("tests")
+          if suite.countTestCases() == 0:
+              raise SystemExit("No tests discovered")
+          result = unittest.TextTestRunner(verbosity=2).run(suite)
+          raise SystemExit(0 if result.wasSuccessful() else 1)
+          PY

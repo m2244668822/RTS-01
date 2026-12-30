@@ -75,3 +75,25 @@ Use least privilege and bounded discovery. Never copy credentials between accoun
 ## Deployment note
 
 The original internal skill specification was a draft. This document publishes the reusable method only, not its private source, installation metadata or local execution configuration. For recovery steps see [Troubleshooting](troubleshooting-playbook.md).
+
+## Local synthetic diagnostic tool
+
+Run the contract and inspect its stored evidence with the following commands.
+
+```bash
+python -m src.rts01_contract --workdir .rts01-synthetic-run
+python -m src.rts01_diagnostics --workdir .rts01-synthetic-run
+```
+
+Use `--task-id` to select a specific synthetic task. Without it, the tool selects the last task inserted into the local queue. It reads the queue, publication index and local mirror without changing them. The JSON report contains a status, a reason code, checks and a suggested next action. Exit code `0` means the stored snapshot matches. Other outcomes return `1`.
+
+The report includes the recorded event sequence, the last UTC timestamp and any bounded failure phase and code. A started event without a completed event indicates incomplete evidence. The process may still be running or may have stopped. A failure event identifies the phase reported by the runner. A publication event and a readback event must reference the same digest and revision as the current index.
+
+Older tasks without events remain partial. Invalid event order or mismatched references block verification. The tool leaves the original records unchanged. If a run is still changing, repeat the inspection after it settles.
+
+The checks describe locally persisted artifacts and runner-reported events. They do not independently prove process execution, exclusive ownership, CAS behavior or a live remote service. Those properties require separate tests or runtime evidence. The local database is not tamper-proof.
+
+For process-backed tasks, the report also checks the recorded lease state.
+An expired active lease requires explicit recovery. See the
+[local Runner and audit guide](local-runner-and-audit.md) for commands and
+independent snapshot verification.

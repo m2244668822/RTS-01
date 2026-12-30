@@ -1,0 +1,15 @@
+{
+  "projects": {
+    "rts01": {
+      "path": ".",
+      "github_repo": "m2244668822/RTS-01",
+      "workflow_ref": "main",
+      "context_files": ["src/rts01_contract.py"]
+    }
+  },
+  "ollama": {
+    "model": "qwen2.5:3b",
+    "port": 11434
+  },
+  "agents": {}
+}

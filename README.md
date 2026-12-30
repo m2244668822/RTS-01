@@ -75,9 +75,22 @@ visible ≠ runnable ≠ claimed ≠ executed ≠ verified
 ```bash
 python -m unittest discover -s tests -v
 python -m src.rts01_contract --workdir .rts01-synthetic-run
+python -m src.rts01_diagnostics --workdir .rts01-synthetic-run
 ```
 
-這會在本機建立可丟棄的 queue，claim 一個 fixture task，執行固定的 `fixture.transform`，將結果以 content-addressed 方式寫入兩次，再從 local remote mirror 讀回相同結果。
+每次執行都會建立新的合成任務與 run。程式透過本機 SQLite 佇列取得獨占 claim，執行固定的 `fixture.transform`，再以版本比對發布內容定址的結果。相同版本的相同內容可重試，過期版本會被拒絕。最後從本機 remote mirror 回讀並核對 run、correlation、版本與內容。
+
+工作目錄會保留各次任務與結果。若要從空白狀態重跑，請指定新的 `--workdir`。輸出中的任務與 run 識別碼每次都不同，轉換結果固定。
+
+測試涵蓋競爭接單、版本衝突、回讀不符與失敗狀態。詳細範圍見 [Integration Contract](docs/RTS-01-integration-contract.md)。
+
+診斷工具會唯讀檢查本機合成資料，列出已通過、失敗及未知的檢查，並提供下一步。可加上 `--task-id` 指定任務，預設選取最後加入佇列的任務。只有快照一致時才以結束碼 `0` 回傳。工具不會自動修復資料。使用自訂工作目錄時，建議放在版本庫外。
+
+新的合成任務會記錄啟動、完成、驗證、發布與回讀事件。診斷報告可據此區分尚無啟動紀錄、啟動後尚無完成紀錄，以及已回報的階段失敗。舊任務缺少事件時會保留未知狀態。
+
+需要實際程序、租約與中斷復原時，請使用 [本機 Runner 與獨立稽核流程](docs/local-runner-and-audit.md)。流程包含可執行命令、復原演練與稽核限制。
+
+需要接入 Codex、GitHub Actions、常駐 Worker 或其他 AI 工具時，請參閱 [多執行器工作流程](docs/multi-provider-work.md)。此流程使用獨立的本機工作佇列。
 
 ## 狀態詞彙
 
