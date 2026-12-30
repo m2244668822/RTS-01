@@ -78,4 +78,4 @@ If a required condition is unknown, the conclusion is not VERIFIED. Results from
 
 The project deliberately prefers the smallest proven repair over a broad redesign. Missing PATH lookup is not evidence that the queue needs replacement. Current evidence outranks stale reports, but contradictory sources must be reconciled rather than ignored.
 
-This repository is an architectural/documentation export, not a turnkey runnable agent platform. See [Integration Contract](RTS-01-integration-contract.md) and [Evidence & Evaluation](evidence-and-evaluation.md).
+This repository includes a fixed local process Runner for lease and recovery exercises. The broader architecture remains a design reference. See the [local Runner and audit guide](local-runner-and-audit.md), [Integration Contract](RTS-01-integration-contract.md) and [Diagnostic Skill](diagnostic-skill.md).

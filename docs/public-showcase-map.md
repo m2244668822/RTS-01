@@ -23,7 +23,7 @@ README
 ├─ Synthetic Task → Synthetic Result
 │  └─ a non-operational example of the evidence shape
 └─ src + tests + GitHub Actions
-   └─ deterministic local contract: queue → claim → bounded execution
+   └─ local fixture contract: queue → claim → bounded execution
       → CAS writeback → remote readback
 ```
 
@@ -39,6 +39,7 @@ README
 | Engineering history | `docs/project-evolution.md` | Sanitized lessons, not private commit history |
 | Task and result contract | `examples/synthetic-task.md`, `examples/synthetic-result.md` | Synthetic values only |
 | Executable reference | `src/`, `tests/`, `.github/workflows/` | Fixed local operation; no arbitrary shell or network |
+| Local process Runner and audit | `docs/local-runner-and-audit.md` | Renewable leases, interruption recovery and independent snapshot checks |
 
 ## Branch disposition
 
@@ -55,7 +56,7 @@ Public RTS-01
 └─ main
    ├─ reviewed documentation
    ├─ synthetic examples
-   └─ deterministic bounded contract test
+   └─ repeatable bounded contract tests
 ```
 
 This is deliberate. “All branches” is not a safe publication rule when a branch may contain a secret, a private path, a service identity, or raw execution evidence. The public equivalent is a reviewed content map, not a branch-for-branch copy.
