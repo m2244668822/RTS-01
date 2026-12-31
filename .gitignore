@@ -13,4 +13,5 @@ logs/
 .rts01-work/
 rts01.local.json
 __pycache__/
-
+.venv/
+*.pyc

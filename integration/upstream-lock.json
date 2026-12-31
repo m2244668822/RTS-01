@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "baseline": "f23a61cfd8b824923c8ad414a615f7bb8c384b35",
+  "state": "candidate_unverified",
+  "source": "default-branch HEAD observed 2026-12-27; not stable release certification",
+  "projects": [
+    {
+      "path": "upstreams/dbos",
+      "url": "https://github.com/dbos-inc/dbos-transact-py.git",
+      "commit": "92efdb3172cfb81fc9c83e313e062642dda1b11a",
+      "repository_license_metadata": "MIT",
+      "role": "durable backend",
+      "license_and_dependency_review": "pending"
+    },
+    {
+      "path": "upstreams/temporal",
+      "url": "https://github.com/temporalio/temporal.git",
+      "commit": "3d5633b060526deb3c357ed5158a7518b1004c45",
+      "repository_license_metadata": "MIT",
+      "role": "alternative server",
+      "license_and_dependency_review": "pending"
+    },
+    {
+      "path": "upstreams/langgraph",
+      "url": "https://github.com/langchain-ai/langgraph.git",
+      "commit": "b792412387b682fae4e5468f39e197d6bafccd52",
+      "repository_license_metadata": "MIT",
+      "role": "state graph",
+      "license_and_dependency_review": "pending"
+    },
+    {
+      "path": "upstreams/opentelemetry",
+      "url": "https://github.com/open-telemetry/opentelemetry-python.git",
+      "commit": "84193b127707fbad47b49999bbf52b01f8e15875",
+      "repository_license_metadata": "Apache-2.0",
+      "role": "local traces",
+      "license_and_dependency_review": "pending"
+    },
+    {
+      "path": "upstreams/inspect-ai",
+      "url": "https://github.com/UKGovernmentBEIS/inspect_ai.git",
+      "commit": "edfc69b451b6c80139c0bb15965fd15548053f22",
+      "repository_license_metadata": "MIT",
+      "role": "independent scoring",
+      "license_and_dependency_review": "pending"
+    },
+    {
+      "path": "upstreams/temporal-sdk-python",
+      "url": "https://github.com/temporalio/sdk-python.git",
+      "commit": "93fc7628e7dffbc14f5e97157a7af50a7bada570",
+      "repository_license_metadata": "MIT",
+      "role": "Temporal Python adapter dependency",
+      "license_and_dependency_review": "pending"
+    }
+  ]
+}

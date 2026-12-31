@@ -1,0 +1,23 @@
+[submodule "upstreams/dbos"]
+	path = upstreams/dbos
+	url = https://github.com/dbos-inc/dbos-transact-py.git
+
+[submodule "upstreams/temporal"]
+	path = upstreams/temporal
+	url = https://github.com/temporalio/temporal.git
+
+[submodule "upstreams/langgraph"]
+	path = upstreams/langgraph
+	url = https://github.com/langchain-ai/langgraph.git
+
+[submodule "upstreams/opentelemetry"]
+	path = upstreams/opentelemetry
+	url = https://github.com/open-telemetry/opentelemetry-python.git
+
+[submodule "upstreams/inspect-ai"]
+	path = upstreams/inspect-ai
+	url = https://github.com/UKGovernmentBEIS/inspect_ai.git
+
+[submodule "upstreams/temporal-sdk-python"]
+	path = upstreams/temporal-sdk-python
+	url = https://github.com/temporalio/sdk-python.git

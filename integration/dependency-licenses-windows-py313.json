@@ -1,0 +1,1620 @@
+{
+  "scope": "installed wheel metadata, not legal clearance",
+  "platform": "Windows",
+  "python": "3.13.17",
+  "packages": [
+    {
+      "name": "agent-client-protocol",
+      "version": "1.1.0",
+      "license_expression": null,
+      "license_summary": null,
+      "license_classifiers": [],
+      "license_files": [],
+      "bundled_license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "aiobotocore",
+      "version": "3.10.0",
+      "license_expression": "Apache-2.0",
+      "license_summary": null,
+      "license_classifiers": [],
+      "license_files": [
+        "LICENSE"
+      ],
+      "bundled_license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "aiohappyeyeballs",
+      "version": "2.7.1",
+      "license_expression": null,
+      "license_summary": "PSF-2.0",
+      "license_classifiers": [
+        "License :: OSI Approved :: Python Software Foundation License"
+      ],
+      "license_files": [
+        "LICENSE"
+      ],
+      "bundled_license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "aiohttp",
+      "version": "3.14.5",
+      "license_expression": "Apache-2.0 AND MIT",
+      "license_summary": null,
+      "license_classifiers": [],
+      "license_files": [
+        "LICENSE",
+        "LICENSE.txt"
+      ],
+      "bundled_license_files": [
+        "LICENSE",
+        "LICENSE.txt"
+      ]
+    },
+    {
+      "name": "aioitertools",
+      "version": "0.13.0",
+      "license_expression": "MIT",
+      "license_summary": null,
+      "license_classifiers": [],
+      "license_files": [
+        "LICENSE"
+      ],
+      "bundled_license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "aiosignal",
+      "version": "1.4.0",
+      "license_expression": null,
+      "license_summary": "Apache 2.0",
+      "license_classifiers": [
+        "License :: OSI Approved :: Apache Software License"
+      ],
+      "license_files": [
+        "LICENSE"
+      ],
+      "bundled_license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "aiosqlite",
+      "version": "0.22.1",
+      "license_expression": null,
+      "license_summary": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "license_files": [
+        "LICENSE"
+      ],
+      "bundled_license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "annotated-doc",
+      "version": "0.0.7",
+      "license_expression": "MIT",
+      "license_summary": null,
+      "license_classifiers": [],
+      "license_files": [
+        "LICENSE"
+      ],
+      "bundled_license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "annotated-types",
+      "version": "0.8.0",
+      "license_expression": "MIT",
+      "license_summary": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "license_files": [
+        "LICENSE"
+      ],
+      "bundled_license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "anyio",
+      "version": "4.16.0",
+      "license_expression": "MIT",
+      "license_summary": null,
+      "license_classifiers": [],
+      "license_files": [
+        "LICENSE"
+      ],
+      "bundled_license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "attrs",
+      "version": "26.1.0",
+      "license_expression": "MIT",
+      "license_summary": null,
+      "license_classifiers": [],
+      "license_files": [
+        "LICENSE"
+      ],
+      "bundled_license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "beautifulsoup4",
+      "version": "4.15.0",
+      "license_expression": null,
+      "license_summary": "MIT License",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "license_files": [
+        "AUTHORS",
+        "LICENSE"
+      ],
+      "bundled_license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "boto3",
+      "version": "1.43.117",
+      "license_expression": null,
+      "license_summary": "Apache-2.0",
+      "license_classifiers": [],
+      "license_files": [
+        "LICENSE",
+        "NOTICE"
+      ],
+      "bundled_license_files": [
+        "LICENSE",
+        "NOTICE"
+      ]
+    },
+    {
+      "name": "botocore",
+      "version": "1.43.117",
+      "license_expression": null,
+      "license_summary": "Apache-2.0",
+      "license_classifiers": [],
+      "license_files": [
+        "LICENSE.txt",
+        "NOTICE"
+      ],
+      "bundled_license_files": [
+        "LICENSE.txt",
+        "NOTICE"
+      ]
+    },
+    {
+      "name": "certifi",
+      "version": "2026.11.20",
+      "license_expression": null,
+      "license_summary": "MPL-2.0",
+      "license_classifiers": [
+        "License :: OSI Approved :: Mozilla Public License 2.0 (MPL 2.0)"
+      ],
+      "license_files": [
+        "LICENSE"
+      ],
+      "bundled_license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "charset-normalizer",
+      "version": "3.5.3",
+      "license_expression": null,
+      "license_summary": "MIT",
+      "license_classifiers": [],
+      "license_files": [
+        "LICENSE"
+      ],
+      "bundled_license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "click",
+      "version": "8.5.1",
+      "license_expression": "BSD-3-Clause",
+      "license_summary": null,
+      "license_classifiers": [],
+      "license_files": [
+        "LICENSE.txt"
+      ],
+      "bundled_license_files": [
+        "LICENSE.txt"
+      ]
+    },
+    {
+      "name": "croniter",
+      "version": "8.0.1",
+      "license_expression": "MIT",
+      "license_summary": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "license_files": [
+        "LICENSE"
+      ],
+      "bundled_license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "dbos",
+      "version": "3.9.0",
+      "license_expression": null,
+      "license_summary": "MIT",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "license_files": [],
+      "bundled_license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "debugpy",
+      "version": "1.8.23",
+      "license_expression": null,
+      "license_summary": "MIT",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "license_files": [
+        "LICENSE"
+      ],
+      "bundled_license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "distro",
+      "version": "1.9.0",
+      "license_expression": null,
+      "license_summary": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: Apache Software License"
+      ],
+      "license_files": [
+        "LICENSE"
+      ],
+      "bundled_license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "docstring-parser",
+      "version": "0.18.0",
+      "license_expression": null,
+      "license_summary": "MIT",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "license_files": [
+        "LICENSE.md"
+      ],
+      "bundled_license_files": [
+        "LICENSE.md"
+      ]
+    },
+    {
+      "name": "fastapi",
+      "version": "0.168.5",
+      "license_expression": "MIT",
+      "license_summary": null,
+      "license_classifiers": [],
+      "license_files": [
+        "LICENSE"
+      ],
+      "bundled_license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "frozenlist",
+      "version": "1.8.0",
+      "license_expression": null,
+      "license_summary": "Apache-2.0",
+      "license_classifiers": [],
+      "license_files": [
+        "LICENSE"
+      ],
+      "bundled_license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "fsspec",
+      "version": "2026.6.0",
+      "license_expression": "BSD-3-Clause",
+      "license_summary": null,
+      "license_classifiers": [],
+      "license_files": [
+        "LICENSE"
+      ],
+      "bundled_license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "greenlet",
+      "version": "3.5.6",
+      "license_expression": "MIT AND PSF-2.0",
+      "license_summary": null,
+      "license_classifiers": [],
+      "license_files": [
+        "LICENSE",
+        "LICENSE.PSF"
+      ],
+      "bundled_license_files": [
+        "LICENSE",
+        "LICENSE.PSF"
+      ]
+    },
+    {
+      "name": "h11",
+      "version": "0.16.0",
+      "license_expression": null,
+      "license_summary": "MIT",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "license_files": [
+        "LICENSE.txt"
+      ],
+      "bundled_license_files": [
+        "LICENSE.txt"
+      ]
+    },
+    {
+      "name": "httpcore",
+      "version": "1.0.9",
+      "license_expression": "BSD-3-Clause",
+      "license_summary": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "license_files": [
+        "LICENSE.md"
+      ],
+      "bundled_license_files": [
+        "LICENSE.md"
+      ]
+    },
+    {
+      "name": "httpcore2",
+      "version": "2.18.2",
+      "license_expression": "BSD-3-Clause",
+      "license_summary": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "license_files": [
+        "LICENSE.md"
+      ],
+      "bundled_license_files": [
+        "LICENSE.md"
+      ]
+    },
+    {
+      "name": "httpx",
+      "version": "0.29.0",
+      "license_expression": "BSD-3-Clause",
+      "license_summary": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "license_files": [
+        "LICENSE.md"
+      ],
+      "bundled_license_files": [
+        "LICENSE.md"
+      ]
+    },
+    {
+      "name": "httpx2",
+      "version": "2.18.2",
+      "license_expression": "BSD-3-Clause",
+      "license_summary": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "license_files": [
+        "LICENSE.md"
+      ],
+      "bundled_license_files": [
+        "LICENSE.md"
+      ]
+    },
+    {
+      "name": "idna",
+      "version": "3.22",
+      "license_expression": "BSD-3-Clause",
+      "license_summary": null,
+      "license_classifiers": [],
+      "license_files": [
+        "LICENSE.md"
+      ],
+      "bundled_license_files": [
+        "LICENSE.md"
+      ]
+    },
+    {
+      "name": "ijson",
+      "version": "3.6.0",
+      "license_expression": "BSD-3-Clause AND ISC",
+      "license_summary": null,
+      "license_classifiers": [],
+      "license_files": [
+        "LICENSE.txt"
+      ],
+      "bundled_license_files": [
+        "LICENSE.txt"
+      ]
+    },
+    {
+      "name": "inspect-ai",
+      "version": "0.3.298",
+      "license_expression": null,
+      "license_summary": "MIT License",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "license_files": [
+        "LICENSE"
+      ],
+      "bundled_license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "jmespath",
+      "version": "1.1.0",
+      "license_expression": null,
+      "license_summary": "MIT",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "license_files": [
+        "LICENSE"
+      ],
+      "bundled_license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "jsonlines",
+      "version": "4.0.0",
+      "license_expression": null,
+      "license_summary": "BSD",
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "license_files": [
+        "LICENSE.rst"
+      ],
+      "bundled_license_files": [
+        "LICENSE.rst"
+      ]
+    },
+    {
+      "name": "jsonpatch",
+      "version": "1.49",
+      "license_expression": "BSD-3-Clause",
+      "license_summary": null,
+      "license_classifiers": [],
+      "license_files": [
+        "LICENSE"
+      ],
+      "bundled_license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "jsonpath-ng",
+      "version": "1.18.0",
+      "license_expression": "Apache-2.0",
+      "license_summary": null,
+      "license_classifiers": [],
+      "license_files": [
+        "LICENSE"
+      ],
+      "bundled_license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "jsonpointer",
+      "version": "3.13",
+      "license_expression": "BSD-3-Clause",
+      "license_summary": null,
+      "license_classifiers": [],
+      "license_files": [
+        "AUTHORS",
+        "LICENSE.txt"
+      ],
+      "bundled_license_files": [
+        "LICENSE.txt"
+      ]
+    },
+    {
+      "name": "jsonref",
+      "version": "1.1.0",
+      "license_expression": null,
+      "license_summary": "MIT",
+      "license_classifiers": [],
+      "license_files": [],
+      "bundled_license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "jsonschema",
+      "version": "4.26.0",
+      "license_expression": "MIT",
+      "license_summary": null,
+      "license_classifiers": [],
+      "license_files": [
+        "COPYING"
+      ],
+      "bundled_license_files": [
+        "COPYING"
+      ]
+    },
+    {
+      "name": "jsonschema-specifications",
+      "version": "2025.9.1",
+      "license_expression": "MIT",
+      "license_summary": null,
+      "license_classifiers": [],
+      "license_files": [
+        "COPYING"
+      ],
+      "bundled_license_files": [
+        "COPYING"
+      ]
+    },
+    {
+      "name": "langchain-core",
+      "version": "1.9.6",
+      "license_expression": null,
+      "license_summary": "MIT",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "license_files": [
+        "LICENSE"
+      ],
+      "bundled_license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "langchain-protocol",
+      "version": "0.0.22",
+      "license_expression": null,
+      "license_summary": "MIT",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "license_files": [
+        "LICENSE"
+      ],
+      "bundled_license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "langgraph",
+      "version": "1.3.6",
+      "license_expression": "MIT",
+      "license_summary": null,
+      "license_classifiers": [],
+      "license_files": [
+        "LICENSE"
+      ],
+      "bundled_license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "langgraph-checkpoint",
+      "version": "4.4.2",
+      "license_expression": "MIT",
+      "license_summary": null,
+      "license_classifiers": [],
+      "license_files": [
+        "LICENSE"
+      ],
+      "bundled_license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "langgraph-checkpoint-sqlite",
+      "version": "3.2.0",
+      "license_expression": "MIT",
+      "license_summary": null,
+      "license_classifiers": [],
+      "license_files": [
+        "LICENSE"
+      ],
+      "bundled_license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "langgraph-prebuilt",
+      "version": "1.2.0",
+      "license_expression": "MIT",
+      "license_summary": null,
+      "license_classifiers": [],
+      "license_files": [
+        "LICENSE"
+      ],
+      "bundled_license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "langgraph-sdk",
+      "version": "0.4.17",
+      "license_expression": "MIT",
+      "license_summary": null,
+      "license_classifiers": [],
+      "license_files": [
+        "LICENSE"
+      ],
+      "bundled_license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "langsmith",
+      "version": "0.18.3",
+      "license_expression": "MIT",
+      "license_summary": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "license_files": [
+        "LICENSE"
+      ],
+      "bundled_license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "linkify-it-py",
+      "version": "2.2.3",
+      "license_expression": null,
+      "license_summary": "MIT",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "license_files": [
+        "LICENSE"
+      ],
+      "bundled_license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "markdown-it-py",
+      "version": "4.4.0",
+      "license_expression": null,
+      "license_summary": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "license_files": [
+        "LICENSE",
+        "LICENSE.markdown-it"
+      ],
+      "bundled_license_files": [
+        "LICENSE",
+        "LICENSE.markdown-it"
+      ]
+    },
+    {
+      "name": "mdit-py-plugins",
+      "version": "0.8.0",
+      "license_expression": null,
+      "license_summary": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "license_files": [
+        "LICENSE"
+      ],
+      "bundled_license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "mdurl",
+      "version": "0.1.2",
+      "license_expression": null,
+      "license_summary": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "license_files": [],
+      "bundled_license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "meteorjson",
+      "version": "3.13.0",
+      "license_expression": "MPL-2.0 AND (Apache-2.0 OR MIT)",
+      "license_summary": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: Apache Software License",
+        "License :: OSI Approved :: MIT License",
+        "License :: OSI Approved :: Mozilla Public License 2.0 (MPL 2.0)"
+      ],
+      "license_files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT",
+        "LICENSE-MPL-2.0"
+      ],
+      "bundled_license_files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT",
+        "LICENSE-MPL-2.0"
+      ]
+    },
+    {
+      "name": "mmh3",
+      "version": "5.3.2",
+      "license_expression": null,
+      "license_summary": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "license_files": [
+        "LICENSE"
+      ],
+      "bundled_license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "multidict",
+      "version": "7.3.0",
+      "license_expression": "Apache-2.0",
+      "license_summary": null,
+      "license_classifiers": [],
+      "license_files": [
+        "LICENSE"
+      ],
+      "bundled_license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "nest-asyncio2",
+      "version": "1.7.4",
+      "license_expression": null,
+      "license_summary": "BSD",
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "license_files": [
+        "LICENSE"
+      ],
+      "bundled_license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "nexus-rpc",
+      "version": "1.6.0",
+      "license_expression": "MIT",
+      "license_summary": null,
+      "license_classifiers": [],
+      "license_files": [
+        "LICENSE"
+      ],
+      "bundled_license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "numpy",
+      "version": "2.5.5",
+      "license_expression": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0",
+      "license_summary": null,
+      "license_classifiers": [],
+      "license_files": [
+        "COPYING",
+        "LICENSE",
+        "LICENSE.md",
+        "LICENSE.txt",
+        "dragon4_LICENSE.txt"
+      ],
+      "bundled_license_files": [
+        "COPYING",
+        "LICENSE",
+        "LICENSE.md",
+        "LICENSE.txt"
+      ]
+    },
+    {
+      "name": "opentelemetry-api",
+      "version": "1.46.2",
+      "license_expression": "Apache-2.0",
+      "license_summary": null,
+      "license_classifiers": [],
+      "license_files": [
+        "LICENSE"
+      ],
+      "bundled_license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "opentelemetry-sdk",
+      "version": "1.46.2",
+      "license_expression": "Apache-2.0",
+      "license_summary": null,
+      "license_classifiers": [],
+      "license_files": [
+        "LICENSE"
+      ],
+      "bundled_license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "opentelemetry-semantic-conventions",
+      "version": "0.67b2",
+      "license_expression": "Apache-2.0",
+      "license_summary": null,
+      "license_classifiers": [],
+      "license_files": [
+        "LICENSE"
+      ],
+      "bundled_license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "ormsgpack",
+      "version": "1.13.1",
+      "license_expression": "Apache-2.0 OR MIT",
+      "license_summary": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: Apache Software License",
+        "License :: OSI Approved :: MIT License"
+      ],
+      "license_files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "bundled_license_files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ]
+    },
+    {
+      "name": "packaging",
+      "version": "26.4",
+      "license_expression": "Apache-2.0 OR BSD-2-Clause",
+      "license_summary": null,
+      "license_classifiers": [],
+      "license_files": [
+        "LICENSE",
+        "LICENSE.APACHE",
+        "LICENSE.BSD"
+      ],
+      "bundled_license_files": [
+        "LICENSE",
+        "LICENSE.APACHE",
+        "LICENSE.BSD"
+      ]
+    },
+    {
+      "name": "pathlib-abc",
+      "version": "0.5.2",
+      "license_expression": null,
+      "license_summary": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: Python Software Foundation License"
+      ],
+      "license_files": [
+        "LICENSE.txt"
+      ],
+      "bundled_license_files": [
+        "LICENSE.txt"
+      ]
+    },
+    {
+      "name": "platformdirs",
+      "version": "4.16.0",
+      "license_expression": "MIT",
+      "license_summary": null,
+      "license_classifiers": [],
+      "license_files": [
+        "LICENSE"
+      ],
+      "bundled_license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "propcache",
+      "version": "0.5.4",
+      "license_expression": null,
+      "license_summary": "Apache-2.0",
+      "license_classifiers": [],
+      "license_files": [
+        "LICENSE",
+        "NOTICE"
+      ],
+      "bundled_license_files": [
+        "LICENSE",
+        "NOTICE"
+      ]
+    },
+    {
+      "name": "protobuf",
+      "version": "7.37.1",
+      "license_expression": null,
+      "license_summary": "BSD-3-Clause",
+      "license_classifiers": [],
+      "license_files": [],
+      "bundled_license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "psutil",
+      "version": "7.2.2",
+      "license_expression": null,
+      "license_summary": "BSD-3-Clause",
+      "license_classifiers": [],
+      "license_files": [
+        "LICENSE"
+      ],
+      "bundled_license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "psycopg",
+      "version": "3.3.11",
+      "license_expression": "LGPL-3.0-only",
+      "license_summary": null,
+      "license_classifiers": [],
+      "license_files": [
+        "LICENSE.txt"
+      ],
+      "bundled_license_files": [
+        "LICENSE.txt"
+      ]
+    },
+    {
+      "name": "psycopg-binary",
+      "version": "3.3.11",
+      "license_expression": "LGPL-3.0-only",
+      "license_summary": null,
+      "license_classifiers": [],
+      "license_files": [
+        "LICENSE.txt"
+      ],
+      "bundled_license_files": [
+        "LICENSE.txt"
+      ]
+    },
+    {
+      "name": "pydantic",
+      "version": "2.14.4",
+      "license_expression": "MIT",
+      "license_summary": null,
+      "license_classifiers": [],
+      "license_files": [
+        "LICENSE"
+      ],
+      "bundled_license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "pydantic-core",
+      "version": "2.50.5",
+      "license_expression": "MIT",
+      "license_summary": null,
+      "license_classifiers": [],
+      "license_files": [
+        "LICENSE"
+      ],
+      "bundled_license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "pygments",
+      "version": "2.21.1",
+      "license_expression": "BSD-2-Clause",
+      "license_summary": null,
+      "license_classifiers": [],
+      "license_files": [
+        "AUTHORS",
+        "LICENSE"
+      ],
+      "bundled_license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "python-dateutil",
+      "version": "2.9.0.post0",
+      "license_expression": null,
+      "license_summary": "Dual License",
+      "license_classifiers": [
+        "License :: OSI Approved :: Apache Software License",
+        "License :: OSI Approved :: BSD License"
+      ],
+      "license_files": [
+        "LICENSE"
+      ],
+      "bundled_license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "python-dotenv",
+      "version": "1.2.5",
+      "license_expression": "BSD-3-Clause",
+      "license_summary": null,
+      "license_classifiers": [],
+      "license_files": [
+        "LICENSE"
+      ],
+      "bundled_license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "pyyaml",
+      "version": "6.0.5",
+      "license_expression": null,
+      "license_summary": "MIT",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "license_files": [
+        "LICENSE"
+      ],
+      "bundled_license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "referencing",
+      "version": "0.37.0",
+      "license_expression": "MIT",
+      "license_summary": null,
+      "license_classifiers": [],
+      "license_files": [
+        "COPYING"
+      ],
+      "bundled_license_files": [
+        "COPYING"
+      ]
+    },
+    {
+      "name": "regex",
+      "version": "2026.12.25",
+      "license_expression": "Apache-2.0 AND CNRI-Python",
+      "license_summary": null,
+      "license_classifiers": [],
+      "license_files": [
+        "LICENSE.txt"
+      ],
+      "bundled_license_files": [
+        "LICENSE.txt"
+      ]
+    },
+    {
+      "name": "requests",
+      "version": "2.34.2",
+      "license_expression": null,
+      "license_summary": "Apache-2.0",
+      "license_classifiers": [
+        "License :: OSI Approved :: Apache Software License"
+      ],
+      "license_files": [
+        "LICENSE",
+        "NOTICE"
+      ],
+      "bundled_license_files": [
+        "LICENSE",
+        "NOTICE"
+      ]
+    },
+    {
+      "name": "requests-toolbelt",
+      "version": "1.0.0",
+      "license_expression": null,
+      "license_summary": "Apache 2.0",
+      "license_classifiers": [
+        "License :: OSI Approved :: Apache Software License"
+      ],
+      "license_files": [
+        "AUTHORS.rst",
+        "LICENSE"
+      ],
+      "bundled_license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "rich",
+      "version": "15.0.0",
+      "license_expression": null,
+      "license_summary": "MIT",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "license_files": [
+        "LICENSE"
+      ],
+      "bundled_license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "rpds-py",
+      "version": "2026.12.2",
+      "license_expression": "MIT",
+      "license_summary": null,
+      "license_classifiers": [],
+      "license_files": [
+        "LICENSE"
+      ],
+      "bundled_license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "s3fs",
+      "version": "2026.6.0",
+      "license_expression": null,
+      "license_summary": "BSD",
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "license_files": [
+        "LICENSE.txt"
+      ],
+      "bundled_license_files": [
+        "LICENSE.txt"
+      ]
+    },
+    {
+      "name": "s3transfer",
+      "version": "0.19.5",
+      "license_expression": null,
+      "license_summary": "Apache License 2.0",
+      "license_classifiers": [
+        "License :: OSI Approved :: Apache Software License"
+      ],
+      "license_files": [
+        "LICENSE.txt",
+        "NOTICE.txt"
+      ],
+      "bundled_license_files": [
+        "LICENSE.txt",
+        "NOTICE.txt"
+      ]
+    },
+    {
+      "name": "semver",
+      "version": "3.2.2",
+      "license_expression": "BSD-3-Clause",
+      "license_summary": null,
+      "license_classifiers": [],
+      "license_files": [
+        "LICENSE.txt"
+      ],
+      "bundled_license_files": [
+        "LICENSE.txt"
+      ]
+    },
+    {
+      "name": "shortuuid",
+      "version": "1.0.13",
+      "license_expression": null,
+      "license_summary": "BSD-3-Clause",
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "license_files": [],
+      "bundled_license_files": [
+        "COPYING"
+      ]
+    },
+    {
+      "name": "six",
+      "version": "1.17.0",
+      "license_expression": null,
+      "license_summary": "MIT",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "license_files": [
+        "LICENSE"
+      ],
+      "bundled_license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "sniffio",
+      "version": "1.3.1",
+      "license_expression": null,
+      "license_summary": "MIT OR Apache-2.0",
+      "license_classifiers": [
+        "License :: OSI Approved :: Apache Software License",
+        "License :: OSI Approved :: MIT License"
+      ],
+      "license_files": [
+        "LICENSE",
+        "LICENSE.APACHE2",
+        "LICENSE.MIT"
+      ],
+      "bundled_license_files": [
+        "LICENSE",
+        "LICENSE.APACHE2",
+        "LICENSE.MIT"
+      ]
+    },
+    {
+      "name": "soupsieve",
+      "version": "4.1.6",
+      "license_expression": "MIT",
+      "license_summary": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "license_files": [
+        "LICENSE.md"
+      ],
+      "bundled_license_files": [
+        "LICENSE.md"
+      ]
+    },
+    {
+      "name": "sqlalchemy",
+      "version": "2.1.10",
+      "license_expression": "MIT",
+      "license_summary": null,
+      "license_classifiers": [],
+      "license_files": [
+        "AUTHORS",
+        "LICENSE"
+      ],
+      "bundled_license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "sqlite-vec",
+      "version": "0.1.9",
+      "license_expression": null,
+      "license_summary": null,
+      "license_classifiers": [],
+      "license_files": [],
+      "bundled_license_files": []
+    },
+    {
+      "name": "starlette",
+      "version": "1.11.2",
+      "license_expression": "BSD-3-Clause",
+      "license_summary": null,
+      "license_classifiers": [],
+      "license_files": [
+        "LICENSE.md"
+      ],
+      "bundled_license_files": [
+        "LICENSE.md"
+      ]
+    },
+    {
+      "name": "temporalio",
+      "version": "1.38.0",
+      "license_expression": "MIT",
+      "license_summary": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "license_files": [
+        "LICENSE"
+      ],
+      "bundled_license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "tenacity",
+      "version": "9.2.1",
+      "license_expression": "Apache-2.0",
+      "license_summary": null,
+      "license_classifiers": [],
+      "license_files": [
+        "LICENSE"
+      ],
+      "bundled_license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "textual",
+      "version": "8.2.8",
+      "license_expression": null,
+      "license_summary": "MIT",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "license_files": [
+        "LICENSE"
+      ],
+      "bundled_license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "tiktoken",
+      "version": "0.14.0",
+      "license_expression": null,
+      "license_summary": null,
+      "license_classifiers": [],
+      "license_files": [
+        "LICENSE"
+      ],
+      "bundled_license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "truststore",
+      "version": "0.10.5",
+      "license_expression": "MIT",
+      "license_summary": null,
+      "license_classifiers": [],
+      "license_files": [
+        "LICENSE"
+      ],
+      "bundled_license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "types-protobuf",
+      "version": "7.37.0.20261223",
+      "license_expression": "Apache-2.0",
+      "license_summary": null,
+      "license_classifiers": [],
+      "license_files": [
+        "LICENSE"
+      ],
+      "bundled_license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "typing-extensions",
+      "version": "4.16.0",
+      "license_expression": "PSF-2.0",
+      "license_summary": null,
+      "license_classifiers": [],
+      "license_files": [
+        "LICENSE"
+      ],
+      "bundled_license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "typing-inspection",
+      "version": "0.4.5",
+      "license_expression": "MIT",
+      "license_summary": null,
+      "license_classifiers": [],
+      "license_files": [
+        "LICENSE"
+      ],
+      "bundled_license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "tzdata",
+      "version": "2026.6",
+      "license_expression": null,
+      "license_summary": "Apache-2.0",
+      "license_classifiers": [],
+      "license_files": [
+        "LICENSE",
+        "LICENSE_APACHE"
+      ],
+      "bundled_license_files": [
+        "LICENSE",
+        "LICENSE_APACHE"
+      ]
+    },
+    {
+      "name": "universal-pathlib",
+      "version": "0.3.11",
+      "license_expression": "MIT",
+      "license_summary": null,
+      "license_classifiers": [],
+      "license_files": [
+        "LICENSE"
+      ],
+      "bundled_license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "urllib3",
+      "version": "2.8.1",
+      "license_expression": "MIT",
+      "license_summary": null,
+      "license_classifiers": [],
+      "license_files": [
+        "LICENSE.txt"
+      ],
+      "bundled_license_files": [
+        "LICENSE.txt"
+      ]
+    },
+    {
+      "name": "uuid-utils",
+      "version": "1.3.0",
+      "license_expression": "BSD-3-Clause",
+      "license_summary": null,
+      "license_classifiers": [],
+      "license_files": [
+        "LICENSE.md"
+      ],
+      "bundled_license_files": [
+        "LICENSE.md"
+      ]
+    },
+    {
+      "name": "uvicorn",
+      "version": "0.58.0",
+      "license_expression": "BSD-3-Clause",
+      "license_summary": null,
+      "license_classifiers": [],
+      "license_files": [
+        "LICENSE.md"
+      ],
+      "bundled_license_files": [
+        "LICENSE.md"
+      ]
+    },
+    {
+      "name": "websockets",
+      "version": "17.4",
+      "license_expression": "BSD-3-Clause",
+      "license_summary": null,
+      "license_classifiers": [],
+      "license_files": [
+        "LICENSE"
+      ],
+      "bundled_license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "wrapt",
+      "version": "2.5.2",
+      "license_expression": "BSD-2-Clause",
+      "license_summary": null,
+      "license_classifiers": [],
+      "license_files": [
+        "LICENSE"
+      ],
+      "bundled_license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "xxhash",
+      "version": "4.1.0",
+      "license_expression": null,
+      "license_summary": "BSD-2-Clause",
+      "license_classifiers": [],
+      "license_files": [
+        "LICENSE"
+      ],
+      "bundled_license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "yarl",
+      "version": "1.25.1",
+      "license_expression": null,
+      "license_summary": "Apache-2.0",
+      "license_classifiers": [],
+      "license_files": [
+        "LICENSE",
+        "NOTICE"
+      ],
+      "bundled_license_files": [
+        "LICENSE",
+        "NOTICE"
+      ]
+    },
+    {
+      "name": "zipfile-zstd",
+      "version": "0.0.4",
+      "license_expression": null,
+      "license_summary": "UNKNOWN",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "license_files": [
+        "LICENSE"
+      ],
+      "bundled_license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "zipp",
+      "version": "4.1.2",
+      "license_expression": "MIT",
+      "license_summary": null,
+      "license_classifiers": [],
+      "license_files": [
+        "LICENSE"
+      ],
+      "bundled_license_files": [
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "zstandard",
+      "version": "0.26.0",
+      "license_expression": "BSD-3-Clause",
+      "license_summary": null,
+      "license_classifiers": [],
+      "license_files": [
+        "LICENSE"
+      ],
+      "bundled_license_files": [
+        "LICENSE"
+      ]
+    }
+  ],
+  "not_installed_on_this_platform": [
+    {
+      "name": "httpx2-jsfetch",
+      "locked": "1.0"
+    }
+  ]
+}
